@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shruti Shekhar Khadake — Portfolio</title>
+  <meta name="description" content="Portfolio of Shruti Shekhar Khadake — Final-year B.Tech IT student. Projects: EnVTR, Placement Prep Dashboard." />
+  <style>
+    :root{--bg:#f7fafc;--card:#ffffff;--muted:#6b7280;--accent:#4f46e5}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:#0f172a; -webkit-font-smoothing:antialiased}
+    .container{max-width:1000px;margin:40px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand h1{margin:0;font-size:1.6rem}
+    .brand p{margin:2px 0 0;color:var(--muted);font-size:0.95rem}
+    nav a{margin-left:14px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:28px;align-items:center}
+    .card{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    .intro h2{margin:0 0 8px;font-size:1.6rem}
+    .intro p{margin:0;color:var(--muted);line-height:1.5}
+    .actions{margin-top:14px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-outline{border:2px solid #e6e9ff;color:var(--accent);background:transparent}
+    .quick-facts ul{list-style:none;padding:0;margin:10px 0 0;color:var(--muted)}
+    section{margin-top:22px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .projects .project{padding:14px;border-radius:12px;background:linear-gradient(180deg, #fff,#fbfbff)}
+    .project h4{margin:0 0 6px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .chip{font-size:12px;padding:6px 8px;border-radius:999px;border:1px solid #eef2ff;color:var(--muted)}
+    .skills ul{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:8px 0 0}
+    .skills li{background:#fff;padding:8px 10px;border-radius:10px;color:var(--muted);font-weight:600}
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:13px}
+    /* responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      nav{display:none}
+    }
+    /* small touches */
+    .meta{font-size:13px;color:var(--muted)}
+    .contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width:600px){.contact-row{grid-template-columns:1fr}}
+    .form-control{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Shruti Shekhar Khadake</h1>
+        <p>Final-year B.Tech — Information Technology • CGPA 8.02</p>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro card">
+          <h2>Hi — I’m Shruti, building practical AI & web projects</h2>
+          <p class="meta">I work on computer vision, 3D virtual try-on systems and web dashboards. I focus on software modeling, cloud fundamentals and placement-focused problem solving.</p>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="#contact">Contact Me</a>
+            <a class="btn btn-outline" href="/resume.pdf" download style="margin-left:10px">Download Resume</a>
+          </div>
+
+          <div style="margin-top:14px;color:var(--muted);font-size:14px">
+            <strong>Location:</strong> Pune, Maharashtra • Open to internships & entry-level roles
+          </div>
+        </div>
+
+        <aside class="card quick-facts">
+          <h3 style="margin:0 0 8px">Quick facts</h3>
+          <ul>
+            <li>🎓 Diploma in Computer Engineering — SVERI's College (2023)</li>
+            <li>📚 Final Year B.Tech — JSPM's RSCOE, Tathawade</li>
+            <li>🏅 AWS Certified • CGPA: 8.02</li>
+            <li>💡 Interests: Software Development, Web Development,OPP, SDLC, STLC </li>
+          </ul>
+        </aside>
+      </section>
+
+      <section id="projects" class="projects">
+        <h3>Projects</h3>
+        <div class="grid-2" style="margin-top:12px">
+          <article class="project">
+            <h4>EnVTR — Enhanced Virtual Trial Room</h4>
+            <p class="meta">Virtual clothes trial room using AI, computer vision and 3D body modeling. Features 3D body scan, virtual try-on simulation and AI styling recommendations.</p>
+            <div class="chips">
+              <span class="chip">Computer Vision</span>
+              <span class="chip">3D Modeling</span>
+              <span class="chip">React</span>
+              <span class="chip">TensorFlow</span>
+            </div>
+            <div style="margin-top:10px"><a href="#" class="meta">View details</a></div>
+          </article>
+
+          <article class="project">
+            <h4>Placement Prep Dashboard</h4>
+            <p class="meta">Dashboard & study-plan generator for placement preparation: aptitude, coding and system-design resources consolidated.</p>
+            <div class="chips">
+              <span class="chip">React</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">MongoDB</span>
+            </div>
+            <div style="margin-top:10px"><a href="#" class="meta">View details</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="grid-2">
+        <div id="skills" class="card skills">
+          <h3 style="margin-top:0">Skills</h3>
+          <ul>
+            <li>Data Structures & Algorithms</li>
+            <li>AWS (Certified)</li>
+            <li>Python • Java • JavaScript</li>
+            <li>C, C++,HTML,CSS</li>
+          </ul>
+        </div>
+
+        <div id="about" class="card">
+          <h3 style="margin-top:0">Education</h3>
+          <div style="margin-top:8px;color:var(--muted);font-size:14px">
+            <strong>Final Year B.Tech — Information Technology</strong>
+            <div>JSPM's RSCOE, Tathawade — CGPA: 8.02</div>
+            <div style="margin-top:8px"><strong>Diploma — Computer Engineering</strong>
+            <div>SVERI's College of Engineering Polytechnic, Pandharpur — 2023</div></div>
+            <div style="margin-top:8px"><strong>SSC</strong>
+            <div>Rajaram English School,Pandharpur — 2020 — 79.20%</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="card" style="margin-top:18px">
+        <h3 style="margin-top:0">Contact</h3>
+        <p class="meta">Have a role or project in mind? Reach out — or use the form below and I will get back to you.</p>
+
+        <div class="contact-row" style="margin-top:12px">
+          <div>
+            <p class="meta"><strong>Email:</strong> <em>shrutikhadake@gmail.com-email@example.com</em></p>
+            <p class="meta"><strong>LinkedIn:</strong> <em>shruti-khadake-8b88aa2b7-linkedin</em></p>
+            <p class="meta"><strong>GitHub:</strong> <em>https://github.com/shrutikhadake</em></p>
+          </div>
+
+          <form onsubmit="handleSubmit(event)" style="display:flex;flex-direction:column;gap:8px">
+            <input name="name" class="form-control" placeholder="Your name" required />
+            <input name="email" class="form-control" type="email" placeholder="Your email" required />
+            <textarea name="message" class="form-control" rows="4" placeholder="Message" required></textarea>
+            <div style="display:flex;gap:8px">
+              <button class="btn btn-primary" type="submit">Send</button>
+              <button class="btn" type="reset">Reset</button>
+            </div>
+            <small class="meta">Note: This demo form uses your default email client to send messages.</small>
+          </form>
+        </div>
+      </section>
+
+      <footer>
+        Built by Shruti </footer>
+    </main>
+  </div>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const name = encodeURIComponent(form.name.value.trim());
+      const email = encodeURIComponent(form.email.value.trim());
+      const message = encodeURIComponent(form.message.value.trim());
+      const subject = encodeURIComponent('Portfolio contact from ' + form.name.value.trim());
+      const body = encodeURIComponent('Name: ' + form.name.value + '\nEmail: ' + form.email.value + '\n\nMessage:\n' + form.message.value);
+      // open default mail client
+      window.location.href = `mailto:replace-with-your-email@example.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
